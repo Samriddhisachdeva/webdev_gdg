@@ -1,3 +1,3 @@
-# webdev_gdg
-my work for the web dev cohort of gdg 
+# IMPROVED WEBSITE 
 MY FIRST WEBPAGE  
+I SUCCESSFULLY PUBLISHED MY WEBPAGE THROUGH VERCEL
